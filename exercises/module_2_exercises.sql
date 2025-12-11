@@ -26,7 +26,6 @@
 -- 💡 Hint: Use COUNT(*) on the customers table
 
 
-
 -- ✅ Solution:
 SELECT COUNT(*) AS total_customers FROM customers;
 -- Expected Result: 5
